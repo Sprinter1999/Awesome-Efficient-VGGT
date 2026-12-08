@@ -8,6 +8,10 @@ A curated list of efficient methods for **Visual Geometry Grounded Transformer (
 
 [**VGGT**](https://arxiv.org/abs/2503.11651) is a representative feed-forward 3D model that directly predicts camera parameters, depth maps, point maps, and 3D point tracks from one or multiple input views. Since its global attention becomes computationally expensive as the number of visual tokens grows, recent studies explore efficient VGGT inference through token reduction, sparse attention, compact architectures, quantization, and test-time training. We also recommend some classic related works which also focus on the efficient feed-forward 3D.
 
+![How VGGT is built. Each view becomes one camera token, four register tokens, and DINOv2 patch tokens. Twenty-four alternating frame and global self-attention blocks then feed a camera head, DPT depth and point-map heads, and a tracking head. Global attention is the quadratic cost.](assets/vggt-architecture.png)
+
+*Redrawn from the public VGGT design. This is not a figure from the paper.*
+
 | Method | Paper | Paper Link | GitHub Repo |
 |---|---|---|---|
 | VGGT | VGGT: Visual Geometry Grounded Transformer | [Paper](https://arxiv.org/abs/2503.11651) | [Code](https://github.com/facebookresearch/vggt) |
@@ -19,6 +23,11 @@ A curated list of efficient methods for **Visual Geometry Grounded Transformer (
 - **Test-Time Training Approach**: Methods that adapt the model at inference time via lightweight self-supervised optimization, without offline training of additional modules.
 - **Quantization Approach**: Methods reducing numerical precision for efficient VGGT deployment.
 - **VGGT-native Extensions**: Related extensions to VGGT.
+
+![Where the methods in this list act. Training-free methods cut tokens or sparsify global attention. Training-aware methods learn a scorer, a cheaper head, or a causal model. Test-time training adapts on the current scene. Quantization lowers the precision of weights or the KV cache.](assets/efficiency-map.png)
+
+*The names under each card are examples. The tables below are the full list.*
+
 ## Training-free Approach
 
 | Method | Paper | Paper Link | GitHub Repo |
