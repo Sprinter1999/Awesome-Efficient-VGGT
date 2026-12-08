@@ -35,6 +35,9 @@ A curated list of efficient methods for **Visual Geometry Grounded Transformer (
 | RetrieveVGGT | Attention Itself Could Retrieve: Training-Free Long Context Streaming 3D Reconstruction via Query-Key Similarity Retrieval | [Paper](https://arxiv.org/abs/2605.09644) | - |
 | RegimeVGGT | RegimeVGGT: Layer-Wise Spatially Preserving Redundancy Removal for Visual Geometry Grounded Transformer | [Paper](https://arxiv.org/abs/2606.18439) | - |
 | DiversityVP | Diversity-aware View Partitioning for Scalable VGGT | [Paper](https://arxiv.org/abs/2607.01885) | - |
+| VGGT-R | Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies | [Paper](https://arxiv.org/abs/2612.07812) | [Project](https://github.com/gezbww/VGGT-R) |
+
+> **Note:** VGGT-R is training-free. It keeps the full patch-token sequence and routes cross-frame global attention through VGGT's pretrained camera and register tokens: restricted attention in early layers (about 99% fewer attention scores per replaced block) and register-guided key/value selection in later layers. On 7-Scenes it reports up to 16.7% and 28.1% gains on depth and point-cloud metrics, and a 3.2× speedup over VGGT at 1,000 frames. The linked repository is the project page; it does not yet ship model code. This differs from VGGT-Ω, which learns a redesigned register-based architecture.
 
 ## Training-aware Approach
 
@@ -86,8 +89,6 @@ A curated list of efficient methods for **Visual Geometry Grounded Transformer (
 | VGGT-Occ | VGGT-Occ: Geometry-Grounded and Density-Aware Gated Fusion for 3D Occupancy Prediction | [Paper](https://arxiv.org/abs/2605.16911) | - |
 | VGGT-CD | VGGT-CD: Training-Free Robust Registration for 3D Change Detection | [Paper](https://arxiv.org/abs/2605.16859) | - |
 | VGGT-Edit | VGGT-Edit: Feed-forward Native 3D Scene Editing with Residual Field Prediction | [Paper](https://arxiv.org/abs/2605.15186) | - |
-
-## 
 
 ## Contributing
 
