@@ -38,7 +38,6 @@ A curated list of efficient methods for **Visual Geometry Grounded Transformer (
 | SwiftVGGT | SwiftVGGT: A Scalable Visual Geometry Grounded Transformer for Large-Scale Scenes | [Paper](https://arxiv.org/abs/2511.18290) | - |
 | HTTM | HTTM: Head-wise Temporal Token Merging for Faster VGGT | [Paper](https://arxiv.org/abs/2511.21317) | - |
 | AVGGT | AVGGT: Rethinking Global Attention for Accelerating VGGT | [Paper](https://arxiv.org/abs/2512.02541) | - |
-| LiteVGGT | LiteVGGT: Boosting Vanilla VGGT via Geometry-aware Cached Token Merging | [Paper](https://arxiv.org/abs/2512.04939) | [Code](https://github.com/GarlicBa/LiteVGGT-repo) |
 | XStreamVGGT | XStreamVGGT: Extremely Memory-Efficient Streaming Vision Geometry Grounded Transformer with KV Cache Compression | [Paper](https://arxiv.org/abs/2601.01204) | [Code](https://github.com/ywh187/XStreamVGGT/) |
 | Spark3R | Spark3R: Asymmetric Token Reduction Makes Fast Feed-Forward 3D Reconstruction | [Paper](https://arxiv.org/abs/2605.06270) | - |
 | RetrieveVGGT | Attention Itself Could Retrieve: Training-Free Long Context Streaming 3D Reconstruction via Query-Key Similarity Retrieval | [Paper](https://arxiv.org/abs/2605.09644) | - |
@@ -59,6 +58,7 @@ A curated list of efficient methods for **Visual Geometry Grounded Transformer (
 | eVGGT | Improving Robotic Manipulation with Efficient Geometry-Aware Vision Encoder | [Paper](https://arxiv.org/abs/2509.15880) | [Code](https://github.com/andvg3/eVGGT) |
 | Co-Me | Co-Me: Confidence-Guided Token Merging for Visual Geometric Transformers | [Paper](https://arxiv.org/abs/2511.14751) | [Code](https://github.com/co-me-tokens/CoMe) |
 | FlashVGGT | FlashVGGT: Efficient and Scalable Visual Geometry Transformers with Compressed Descriptor Attention | [Paper](https://arxiv.org/abs/2512.01540) | - |
+| LiteVGGT | LiteVGGT: Boosting Vanilla VGGT via Geometry-aware Cached Token Merging | [Paper](https://arxiv.org/abs/2512.04939) | [Code](https://github.com/GarlicBa/LiteVGGT-repo) |
 | PaceVGGT | PaceVGGT: Pre-Alternating-Attention Token Pruning for Visual Geometry Transformers | [Paper](https://arxiv.org/abs/2605.08371) | - |
 | Lite3R | Lite3R: A Model-Agnostic Framework for Efficient Feed-Forward 3D Reconstruction | [Paper](https://arxiv.org/abs/2605.11354) | [Code](https://github.com/AIGeeksGroup/Lite3R) |
 | TurboVGGT | TurboVGGT: Fast Visual Geometry Reconstruction with Adaptive Alternating Attention | [Paper](https://arxiv.org/abs/2605.14315) | - |
@@ -66,7 +66,7 @@ A curated list of efficient methods for **Visual Geometry Grounded Transformer (
 | Mamba-VGGT | Mamba-VGGT: Persistent Long-Sequence Video Geometry Grounded Transformer via External Sliding Window Mamba Memory | [Paper](https://arxiv.org/abs/2605.17478) | - |
 | VGGT-Prime | VGGT-Prime: Compute-Adaptive Mixture-of-Heads for Efficient Visual Geometry Transformers | [Paper](https://arxiv.org/abs/2609.23733) | - |
 
-> **Note:** Co-Me keeps the base model frozen, but is categorized as training-aware because it distills a lightweight confidence predictor. StreamVGGT is categorized as training-aware because it distills a causal architecture from VGGT.
+> **Note:** Co-Me keeps the base model frozen, but is categorized as training-aware because it distills a lightweight confidence predictor. StreamVGGT is categorized as training-aware because it distills a causal architecture from VGGT. LiteVGGT fine-tunes the aggregator and the camera and depth heads after geometry-aware cached token merging, so it is categorized as training-aware.
 
 ## Test-Time Training Approach
 
