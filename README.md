@@ -33,8 +33,11 @@ A curated list of efficient methods for **Visual Geometry Grounded Transformer (
 | XStreamVGGT | XStreamVGGT: Extremely Memory-Efficient Streaming Vision Geometry Grounded Transformer with KV Cache Compression | [Paper](https://arxiv.org/abs/2601.01204) | [Code](https://github.com/ywh187/XStreamVGGT/) |
 | Spark3R | Spark3R: Asymmetric Token Reduction Makes Fast Feed-Forward 3D Reconstruction | [Paper](https://arxiv.org/abs/2605.06270) | - |
 | RetrieveVGGT | Attention Itself Could Retrieve: Training-Free Long Context Streaming 3D Reconstruction via Query-Key Similarity Retrieval | [Paper](https://arxiv.org/abs/2605.09644) | - |
+| GoToHunt | Good Token Hunting: A Hitchhiker's Guide to Token Selection for Visual Geometry Transformers | [Paper](https://arxiv.org/abs/2605.23892) | [Code](https://github.com/zsh2000/gotohunt) |
 | RegimeVGGT | RegimeVGGT: Layer-Wise Spatially Preserving Redundancy Removal for Visual Geometry Grounded Transformer | [Paper](https://arxiv.org/abs/2606.18439) | - |
 | DiversityVP | Diversity-aware View Partitioning for Scalable VGGT | [Paper](https://arxiv.org/abs/2607.01885) | - |
+| BlazeVGGT | BlazeVGGT: 13× Faster VGGT at 2,000 Frames via Camera Token without Training | [Paper](https://arxiv.org/abs/2610.29454) | [Code](https://github.com/MagiciannnY/BlazeVGGT) |
+| GPA-VGGT | GPA-VGGT: Geometry-Preserving Acceleration of VGGT | [Paper](https://arxiv.org/abs/2610.37000) | [Code](https://github.com/noheat61/GPA-VGGT) |
 | VGGT-R | Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies | [Paper](https://arxiv.org/abs/2612.07812) | [Project](https://github.com/gezbww/VGGT-R) |
 
 > **Note:** VGGT-R is training-free. It keeps the full patch-token sequence and routes cross-frame global attention through VGGT's pretrained camera and register tokens: restricted attention in early layers (about 99% fewer attention scores per replaced block) and register-guided key/value selection in later layers. On 7-Scenes it reports up to 16.7% and 28.1% gains on depth and point-cloud metrics, and a 3.2× speedup over VGGT at 1,000 frames. The linked repository is the project page; it does not yet ship model code. This differs from VGGT-Ω, which learns a redesigned register-based architecture.
@@ -52,6 +55,7 @@ A curated list of efficient methods for **Visual Geometry Grounded Transformer (
 | TurboVGGT | TurboVGGT: Fast Visual Geometry Reconstruction with Adaptive Alternating Attention | [Paper](https://arxiv.org/abs/2605.14315) | - |
 | D4RT | Efficiently Reconstructing Dynamic Scenes One D4RT at a Time | [Paper](https://arxiv.org/pdf/2512.08924) | - |
 | Mamba-VGGT | Mamba-VGGT: Persistent Long-Sequence Video Geometry Grounded Transformer via External Sliding Window Mamba Memory | [Paper](https://arxiv.org/abs/2605.17478) | - |
+| VGGT-Prime | VGGT-Prime: Compute-Adaptive Mixture-of-Heads for Efficient Visual Geometry Transformers | [Paper](https://arxiv.org/abs/2609.23733) | - |
 
 > **Note:** Co-Me keeps the base model frozen, but is categorized as training-aware because it distills a lightweight confidence predictor. StreamVGGT is categorized as training-aware because it distills a causal architecture from VGGT.
 
@@ -76,6 +80,7 @@ A curated list of efficient methods for **Visual Geometry Grounded Transformer (
 | TAPTQ | Tail-Aware Post-Training Quantization for 3D Geometry Models | [Paper](https://arxiv.org/abs/2602.01741) | - |
 | FGQ | Not All Tasks Quantize Equally: Fisher-Guided Quantization for Visual Geometry Transformer | [Paper](https://arxiv.org/abs/2605.15828) | [Code](https://github.com/ypzhng/FGQ) |
 | QVGGT | QVGGT: Post-Training Quantized Visual Geometry Grounded Transformer | [Paper](https://arxiv.org/abs/2605.31124) | - |
+| QuantStream3D | QuantStream3D: Geometry-Aligned Low-Bit KV Cache Quantization for Streaming Visual Geometry Transformers | [Paper](https://arxiv.org/abs/2611.27901) | [Code](https://github.com/ZunhaiSu/QuantStream3D) |
 
 
 ## VGGT-native Extensions
