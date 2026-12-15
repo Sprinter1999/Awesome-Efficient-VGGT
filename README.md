@@ -14,7 +14,9 @@ A curated list of efficient methods for **Visual Geometry Grounded Transformer (
 
 | Method | Paper | Paper Link | GitHub Repo |
 |---|---|---|---|
-| VGGT | VGGT: Visual Geometry Grounded Transformer | [Paper](https://arxiv.org/abs/2503.11651) | [Code](https://github.com/facebookresearch/vggt) |
+| 🏆 **VGGT** | **VGGT: Visual Geometry Grounded Transformer** <br><sub>[CVPR 2025 Best Paper](https://cvpr.thecvf.com/Conferences/2025/BestPapersDemos)</sub> | [Paper](https://arxiv.org/abs/2503.11651) | [Code](https://github.com/facebookresearch/vggt) |
+
+> 🏆 **CVPR Best Papers in this list:** [VGGT](https://arxiv.org/abs/2503.11651) ([CVPR 2025 Best Paper](https://cvpr.thecvf.com/Conferences/2025/BestPapersDemos)) and [D4RT](https://arxiv.org/pdf/2512.08924) ([CVPR 2026 Best Paper](https://cvpr.thecvf.com/Conferences/2026/News/Best_Papers)). Both rows are marked with 🏆.
 
 ## Taxonomy
 
@@ -62,7 +64,7 @@ A curated list of efficient methods for **Visual Geometry Grounded Transformer (
 | PaceVGGT | PaceVGGT: Pre-Alternating-Attention Token Pruning for Visual Geometry Transformers | [Paper](https://arxiv.org/abs/2605.08371) | - |
 | Lite3R | Lite3R: A Model-Agnostic Framework for Efficient Feed-Forward 3D Reconstruction | [Paper](https://arxiv.org/abs/2605.11354) | [Code](https://github.com/AIGeeksGroup/Lite3R) |
 | TurboVGGT | TurboVGGT: Fast Visual Geometry Reconstruction with Adaptive Alternating Attention | [Paper](https://arxiv.org/abs/2605.14315) | - |
-| D4RT | Efficiently Reconstructing Dynamic Scenes One D4RT at a Time | [Paper](https://arxiv.org/pdf/2512.08924) | - |
+| 🏆 **D4RT** | **Efficiently Reconstructing Dynamic Scenes One D4RT at a Time** <br><sub>[CVPR 2026 Best Paper](https://cvpr.thecvf.com/Conferences/2026/News/Best_Papers)</sub> | [Paper](https://arxiv.org/pdf/2512.08924) | - |
 | Mamba-VGGT | Mamba-VGGT: Persistent Long-Sequence Video Geometry Grounded Transformer via External Sliding Window Mamba Memory | [Paper](https://arxiv.org/abs/2605.17478) | - |
 | VGGT-Prime | VGGT-Prime: Compute-Adaptive Mixture-of-Heads for Efficient Visual Geometry Transformers | [Paper](https://arxiv.org/abs/2609.23733) | - |
 
